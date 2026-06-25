@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Francine Hoppen | Advocacia Estratégica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root { 
+        --navy: #001a33; 
+        --rose: #f4c2c2; 
+        --rose-strong: #d8a0a0; 
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; scroll-behavior: smooth; }
+    
+    body { background: var(--navy); color: var(--rose); line-height: 1.8; }
+    
+    /* Títulos e Nomes em Rosé Forte com transição */
+    h1, h2, h3 { color: var(--rose-strong) !important; transition: color 0.3s ease; }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end; 
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(rgba(0, 26, 51, 0.4), rgba(0, 26, 51, 0.9)), url('WhatsApp Image 2026-05-27 at 11.14.06.jpeg');
+      background-size: cover;
+      background-position: top center; 
+      background-repeat: no-repeat;
+      padding-bottom: 80px;
+    }
+
+    h1 { font-size: 4rem; margin-bottom: 5px; letter-spacing: 2px; }
+    .oab { font-size: 1.1rem; margin-bottom: 20px; color: var(--rose); text-transform: uppercase; letter-spacing: 4px; }
+    
+    /* Animação suave para botões */
+    .btn { 
+      padding: 14px 30px; 
+      text-decoration: none; 
+      border-radius: 50px; 
+      font-weight: 600; 
+      transition: all 0.4s ease; 
+      display: inline-block; 
+      margin: 10px; 
+      border: 1px solid var(--rose-strong); 
+      color: #fff !important; 
+    }
+    
+    .btn:hover { 
+      transform: scale(1.05); 
+      background: var(--rose-strong); 
+      color: var(--navy) !important; 
+      cursor: pointer;
+    }
+    
+    .btn-wpp { background: #25D366; border: 1px solid #25D366; }
+    .btn-insta { background: #E1306C; border: 1px solid #E1306C; }
+
+    .sobre { padding: 100px 10%; background: #002244; }
+    .sobre-flex { display: flex; align-items: center; justify-content: center; gap: 60px; max-width: 1000px; margin: 0 auto; flex-wrap: wrap; }
+    
+    /* Animação para a foto da advogada */
+    .sobre-foto { 
+      width: 320px; 
+      border-radius: 20px; 
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3); 
+      transition: transform 0.5s ease; 
+    }
+
+    .sobre-foto:hover { 
+      transform: scale(1.02) rotate(2deg); 
+    }
+    
+    .areas { padding: 100px 10%; text-align: center; }
+    .areas h2 { margin-bottom: 60px; font-size: 2.2rem; }
+    .areas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+    
+    /* Animação suave para os cards de atuação */
+    .card { 
+      background: rgba(255,255,255,0.03); 
+      padding: 50px; 
+      border-radius: 25px; 
+      transition: all 0.4s ease; 
+      border: 1px solid rgba(244,194,194,0.1); 
+    }
+
+    .card:hover { 
+      transform: translateY(-15px); 
+      background: rgba(244,194,194,0.05); 
+      border-color: var(--rose-strong); 
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2); 
+    }
+
+    .card i { font-size: 3rem; margin-bottom: 25px; color: var(--rose-strong); }
+    
+    footer { text-align: center; padding: 50px; background: #000f1f; color: var(--rose); }
+    .gallery-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 50px 10%; background: #002244; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Francine Hoppen</h1>
+    <p class="oab">OAB/RS 113.674</p>
+    <p style="font-size: 1.3rem; margin-bottom: 20px; color: var(--rose-strong);">Advocacia Estratégica e Humanizada</p>
+    <div>
+        <a class="btn btn-wpp" href="https://wa.me/5551993711582" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a class="btn btn-insta" href="https://www.instagram.com/francine.hoppen.adv/" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+    </div>
+  </section>
+
+  <section class="sobre">
+    <div class="sobre-flex">
+        <img src="fotofran.jpeg" alt="Francine Hoppen" class="sobre-foto">
+        <div class="sobre-texto">
+            <h2>Sobre a Advogada</h2>
+            <p>Com uma trajetória pautada na ética e na busca incessante pela justiça, Francine Hoppen dedica sua atuação à defesa dos direitos fundamentais. Especialista em oferecer soluções jurídicas que equilibram a técnica apurada com a sensibilidade necessária para entender cada caso de forma única. Seu compromisso é com a clareza, a eficácia e a humanização do atendimento, garantindo segurança jurídica aos seus clientes em momentos decisivos.</p>
+        </div>
+    </div>
+  </section>
+
+  <section class="areas">
+    <h2>Áreas de Atuação</h2>
+    <div class="areas-grid">
+      <div class="card"><i class="fa-solid fa-person-cane"></i><h3>Direito Previdenciário</h3><p>Protegendo o seu futuro e garantindo seus benefícios com agilidade.</p></div>
+      <div class="card"><i class="fa-solid fa-file-signature"></i><h3>Direito Civil e Contratos</h3><p>Análise estratégica de contratos e resolução de conflitos civis.</p></div>
+      <div class="card"><i class="fa-solid fa-comments-dollar"></i><h3>Consultoria Jurídica</h3><p>Orientação preventiva e personalizada para suas decisões.</p></div>
+    </div>
+  </section>
+
+  <section class="gallery-grid">
+      <img src="DIREITO1.png" style="max-width: 300px; border-radius: 15px;" alt="Como posso ajudar">
+      <img src="DIREITO2.png" style="max-width: 300px; border-radius: 15px;" alt="Direito Previdenciário">
+      <img src="DIREITO3.png" style="max-width: 300px; border-radius: 15px;" alt="Direito do Consumidor">
+      <img src="DIREITO4.png" style="max-width: 300px; border-radius: 15px;" alt="Direito Bancário">
+      <img src="DIREITO5.png" style="max-width: 300px; border-radius: 15px;" alt="Benefício Negado">
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Francine Hoppen Advocacia | OAB/RS 113.674</p>
+  </footer>
+</body>
+</html>
